@@ -7,7 +7,7 @@
 - User can change role to car Owners .
 - Real time booking application
 
-## Techonoligies used
+## Technologies used
 - MongoDb Atlas
 - Express.js
 - React.js
