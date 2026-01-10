@@ -1,7 +1,6 @@
 # CarRental
 
-## This project is about the car booking management system ! It supports two persons one is user and another is car owner . An user can book the cars for the rides according 
-their choice based upon date and car availability . Owner can list the car , set its availability and know about all the booking details .
+## This project is about the car booking management system ! It supports two persons one is user and another is car owner . An user can book the cars for the rides according their choice based upon date and car availability . Owner can list the car , set its availability and know about all the booking details .
 
 ## Features
 - User login / register authentication .
